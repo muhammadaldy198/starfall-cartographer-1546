@@ -98,7 +98,7 @@ export const CONTRACTS = [
   { id: "science80", title: "The Long Survey", task: "Earn 80 science", goal: 80, reward: 240, metric: "scienceTotal" },
   { id: "regions", title: "Every Colour of Sky", task: "Chart a world in all 6 regions", goal: 6, reward: 420, metric: "regions" },
   { id: "chart18", title: "Nearly the Whole Atlas", task: "Chart 18 worlds", goal: 18, reward: 650, metric: "charted" },
-  { id: "relic20", title: "The Starfall Collection", task: "Recover 20 relics", goal: 20, reward: 900, metric: "relics" },
+  { id: "relic20", title: "The Aurora Collection", task: "Recover 20 relics", goal: 20, reward: 900, metric: "relics" },
   { id: "chart24", title: "Grand Cartographer", task: "Chart all 24 worlds", goal: 24, reward: 1500, metric: "charted" },
 ];
 
