@@ -324,5 +324,5 @@ export function drawShip(ctx, state) {
   ctx.fillStyle = "#ffffff";
   ctx.beginPath(); ctx.arc(12, -1.5, 1.8, 0, 6.29); ctx.fill();
   ctx.restore();
-  label(ctx, "SV STARFALL", drawX, drawY - 30, 11.5, "#ffe2a0", 800, "center");
+  label(ctx, "SV AURORA", drawX, drawY - 30, 11.5, "#ffe2a0", 800, "center");
 }
