@@ -23,4 +23,4 @@ const dossier = buildDossier(outputDir, {
   game_path_max_bytes: 1000,
 });
 writeFileSync(join(outputDir, "dossier.json"), dossier);
-console.log(`STARFALL CARTOGRAPHER: game, screenshots and dossier.json (${dossier.length} bytes) written to ${outputDir}`);
+console.log(`AURORA LEDGER: game, screenshots and dossier.json (${dossier.length} bytes) written to ${outputDir}`);
