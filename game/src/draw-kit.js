@@ -1,4 +1,4 @@
-// Small canvas drawing kit shared by every Starfall Cartographer screen.
+// Small canvas drawing kit shared by every Aurora Ledger screen.
 export const INK = "#eaf6ff";
 export const DIM = "#9db8cc";
 export const CYAN = "#43e8d8";
