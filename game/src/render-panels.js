@@ -10,7 +10,7 @@ const TONES = { plain: "#c7dcee", cyan: CYAN, gold: AMBER, coral: "#ffb09a" };
 
 export function drawTopHud(ctx, state) {
   roundedPanel(ctx, 8, 6, 1264, 54, "rgba(8,14,34,0.94)");
-  label(ctx, "STARFALL CARTOGRAPHER", 22, 25, 23, INK, 900);
+  label(ctx, "AURORA LEDGER", 22, 25, 23, INK, 900);
   label(ctx, "chart 24 worlds · 96 sites · 48 relics · 72 days", 23, 47, 12.5, CYAN, 700);
   const chips = [
     ["DAY", `${state.day} / ${DAY_LIMIT}`, state.day > 60 ? CORAL : INK],
@@ -313,7 +313,7 @@ export function drawOverlays(ctx, state) {
     ctx.fillRect(0, 0, 1280, 800);
     roundedPanel(ctx, 390, 252, 500, 286, "rgba(10,18,40,0.97)", state.over === "win" ? AMBER : CORAL);
     const title = state.over === "win" ? "★ GRAND CARTOGRAPHER ★"
-      : state.over === "hull" ? "THE STARFALL IS LOST" : "THE CHARTER ENDS";
+      : state.over === "hull" ? "THE AURORA IS LOST" : "THE CHARTER ENDS";
     label(ctx, title, 640, 304, 30, state.over === "win" ? AMBER : CORAL, 900, "center");
     label(ctx, `${state.charted.size}/24 worlds · ${state.sitesDone.size}/96 sites · ${state.relicsFound.size}/48 relics`,
       640, 348, 17, INK, 800, "center");
