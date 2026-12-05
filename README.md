@@ -1,10 +1,10 @@
-# STARFALL CARTOGRAPHER — chart 24 worlds, 96 sites, 48 relics in 72 days
+# AURORA LEDGER — chart 24 worlds, 96 sites, 48 relics in 72 days
 
 [![competition](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
 [![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/muhammadaldy198/starfall-cartographer-1546/rank.svg)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
 [![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/muhammadaldy198/starfall-cartographer-1546/reward.svg)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
 
-You are the cartographer of the SV Starfall, chartered for 72 days to fill a
+You are the cartographer of the SV Aurora, chartered for 72 days to fill a
 blank atlas. Twenty-four named worlds wait in six regions — Aurelian Reach,
 Verdant Drift, Crimson Shoals, Violet Deep, Cyan Expanse and Ember Fringe —
 each with four surface sites and two buried relics: 96 sites and 48 relics in
@@ -17,7 +17,7 @@ worlds before day 72 to become Grand Cartographer.
 
 - **Click a world** to select it; the dashed route shows its fuel and day cost.
 - **T / Travel** burns to the selected world. **S / Scan** marks its 4 sites.
-- **L / Land** sends rover SF-1 down; drive with **WASD or arrow keys** to each
+- **L / Land** sends rover AU-1 down; drive with **WASD or arrow keys** to each
   beacon to collect credits, science and relics. Recharge at the lander, **O**
   returns to orbit.
 - **A** opens the atlas/codex, **R** the refit yard at a port, **M** the star
