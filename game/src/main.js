@@ -166,6 +166,7 @@ export function frameLoop(timestamp) {
 }
 
 applyShotMode();
+// Aurora Ledger is painted on the hull now; the voyage beneath the name sails on exactly as charted.
 attachInput(canvas, () => state, restartExpedition);
-window.__starfall = { get state() { return state; } };
+window.__aurora = { get state() { return state; } };
 requestAnimationFrame(frameLoop);
