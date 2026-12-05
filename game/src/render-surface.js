@@ -252,7 +252,7 @@ export function drawRover(ctx, state, world) {
   ctx.strokeStyle = "rgba(70,35,5,0.75)"; ctx.lineWidth = 1.4; ctx.stroke();
   ctx.fillStyle = "#12344d";
   ctx.beginPath(); ctx.roundRect(-30, -15, 34, 15, 4); ctx.fill();
-  label(ctx, "SF-1", -13, -7, 12, CYAN, 900, "center");
+  label(ctx, "AU-1", -13, -7, 12, CYAN, 900, "center");
   // Mast camera and sample arm.
   ctx.strokeStyle = "#e8f4ff"; ctx.lineWidth = 4;
   ctx.beginPath(); ctx.moveTo(24, -18); ctx.lineTo(30, -46); ctx.stroke();
@@ -266,6 +266,6 @@ export function drawRover(ctx, state, world) {
   ctx.beginPath(); ctx.moveTo(36, 2); ctx.lineTo(56, 14); ctx.lineTo(66, 6); ctx.stroke();
   diamond(ctx, 68, 4, 5, AMBER);
   ctx.restore();
-  label(ctx, "ROVER SF-1 — WASD / arrows", x, y - 74, 12, "#ffe2a0", 800, "center");
+  label(ctx, "ROVER AU-1 — WASD / arrows", x, y - 74, 12, "#ffe2a0", 800, "center");
   void world;
 }
